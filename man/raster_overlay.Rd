@@ -27,7 +27,7 @@ raster_overlay(
 
 \item{verbose}{logical}
 
-\item{raster_brick}{\link[raster:Raster-classes]{raster::Raster}}
+\item{raster_brick}{\link[raster:Raster-class]{raster::Raster}}
 }
 \description{
 raster_overlay

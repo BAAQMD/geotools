@@ -4,7 +4,6 @@ S3method(as.data.frame,GoogleGeocoderResult)
 S3method(filter,SpatialLinesDataFrame)
 S3method(filter,SpatialPointsDataFrame)
 S3method(filter,SpatialPolygonsDataFrame)
-S3method(filter_,SpatialDataFrame)
 S3method(mutate,SpatialLinesDataFrame)
 S3method(mutate,SpatialPointsDataFrame)
 S3method(mutate,SpatialPolygonsDataFrame)
@@ -23,6 +22,7 @@ export(coordinates_to_columns)
 export(cut_raster)
 export(drop_geometry)
 export(feature_ids)
+export(filter_.SpatialDataFrame)
 export(filter_spatial)
 export(force_crs)
 export(fortify_xy)
@@ -84,86 +84,117 @@ importClassesFrom(raster,RasterStack)
 importClassesFrom(sp,SpatialLinesDataFrame)
 importClassesFrom(sp,SpatialPointsDataFrame)
 importClassesFrom(sp,SpatialPolygonsDataFrame)
-importFrom(cacher,`%or%`)
-importFrom(cacher,cached)
+importFrom(cacher,
+  `%or%`,
+  cached
+)
 importFrom(digest,digest)
-importFrom(dplyr,filter)
-importFrom(dplyr,filter_)
-importFrom(dplyr,filter_at)
-importFrom(dplyr,mutate)
-importFrom(dplyr,mutate_at)
-importFrom(dplyr,select)
-importFrom(dplyr,select_vars)
+importFrom(dplyr,
+  filter,
+  filter_,
+  mutate,
+  mutate_at
+)
 importFrom(exactextractr,exact_extract)
-importFrom(fs,file_delete)
-importFrom(fs,file_exists)
-importFrom(fs,path_ext)
-importFrom(fs,path_ext_set)
-importFrom(fs,path_rel)
+importFrom(fs,
+  file_delete,
+  file_exists,
+  path_ext,
+  path_ext_set,
+  path_rel
+)
 importFrom(funtools,rbind_list)
-importFrom(ggplot2,annotation_raster)
-importFrom(ggplot2,fortify)
-importFrom(ggplot2,ggplot)
+importFrom(ggplot2,
+  annotation_raster,
+  fortify,
+  ggplot
+)
 importFrom(glue,glue)
 importFrom(gstat,idw)
 importFrom(here,here)
-importFrom(httr,GET)
-importFrom(httr,accept_json)
-importFrom(httr,content)
-importFrom(httr,parse_url)
-importFrom(httr,status_code)
-importFrom(httr,stop_for_status)
-importFrom(jsonlite,fromJSON)
-importFrom(jsonlite,toJSON)
-importFrom(lazyeval,all_dots)
-importFrom(lazyeval,lazy_eval)
+importFrom(httr,
+  GET,
+  accept_json,
+  content,
+  parse_url,
+  status_code,
+  stop_for_status
+)
+importFrom(jsonlite,
+  fromJSON,
+  toJSON
+)
+importFrom(lazyeval,
+  all_dots,
+  lazy_eval
+)
 importFrom(mapview,mapview)
-importFrom(methods,as)
-importFrom(methods,slot)
-importFrom(methods,slotNames)
+importFrom(methods,
+  as,
+  slot,
+  slotNames
+)
 importFrom(ncmeta,nc_atts)
 importFrom(png,writePNG)
 importFrom(progress,progress_bar)
-importFrom(purrr,map)
-importFrom(purrr,map2)
-importFrom(purrr,map_chr)
-importFrom(purrr,quietly)
-importFrom(raster,as.array)
-importFrom(raster,extract)
-importFrom(raster,raster)
+importFrom(purrr,
+  map,
+  map2,
+  map_chr,
+  quietly
+)
+importFrom(raster,
+  as.array,
+  extract,
+  raster
+)
 importFrom(rlang,is_empty)
-importFrom(sf,st_as_sf)
-importFrom(sf,st_bbox)
-importFrom(sf,st_buffer)
-importFrom(sf,st_centroid)
-importFrom(sf,st_coordinates)
-importFrom(sf,st_crs)
-importFrom(sf,st_drop_geometry)
-importFrom(sf,st_filter)
-importFrom(sf,st_intersection)
-importFrom(sf,st_transform)
-importFrom(sf,st_union)
-importFrom(sf,st_write)
-importFrom(slippymath,bbox_to_tile_grid)
-importFrom(slippymath,compose_tile_grid)
-importFrom(sp,CRS)
-importFrom(sp,SpatialPointsDataFrame)
-importFrom(sp,gridded)
-importFrom(sp,proj4string)
+importFrom(sf,
+  st_as_sf,
+  st_bbox,
+  st_buffer,
+  st_centroid,
+  st_coordinates,
+  st_crs,
+  st_drop_geometry,
+  st_filter,
+  st_intersection,
+  st_transform,
+  st_union,
+  st_write
+)
+importFrom(slippymath,
+  bbox_to_tile_grid,
+  compose_tile_grid
+)
+importFrom(sp,
+  CRS,
+  SpatialPointsDataFrame,
+  gridded,
+  proj4string
+)
 importFrom(stats,as.formula)
-importFrom(stringr,str_c)
-importFrom(stringr,str_detect)
-importFrom(stringr,str_glue)
-importFrom(stringr,str_match)
-importFrom(terra,crs)
-importFrom(terra,ext)
-importFrom(terra,rast)
-importFrom(terra,sources)
-importFrom(terra,values)
-importFrom(terra,weighted.mean)
-importFrom(terra,writeRaster)
-importFrom(tibble,as_tibble)
-importFrom(tibble,tibble)
-importFrom(utils,download.file)
-importFrom(utils,unzip)
+importFrom(stringr,
+  str_c,
+  str_detect,
+  str_glue,
+  str_match
+)
+importFrom(terra,
+  crs,
+  ext,
+  rast,
+  sources,
+  values,
+  weighted.mean,
+  writeRaster
+)
+importFrom(tibble,
+  as_tibble,
+  tibble
+)
+importFrom(utils,
+  download.file,
+  unzip
+)
 importFrom(xfun,file_ext)

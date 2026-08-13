@@ -11,9 +11,9 @@ filter_spatial(x, y, FUN = st_intersects, ..., verbose = getOption("verbose"))
 
 \item{y}{object to filter with}
 
-\item{FUN}{(function) a spatial predicate, for example: \code{\link[sf:geos_binary_pred]{sf::st_intersects()}}}
+\item{FUN}{(function) a spatial predicate, for example: \code{\link[sf:st_intersects]{sf::st_intersects()}}}
 
-\item{...}{further arguments to \code{\link[sf:st_join]{sf::st_filter()}}}
+\item{...}{further arguments to \code{\link[sf:st_filter]{sf::st_filter()}}}
 
 \item{verbose}{(logical)}
 }
@@ -21,7 +21,7 @@ filter_spatial(x, y, FUN = st_intersects, ..., verbose = getOption("verbose"))
 (typically) a subset of \code{x}
 }
 \description{
-A slightly more convenient version of \code{\link[sf:st_join]{sf::st_filter()}}. It does the
+A slightly more convenient version of \code{\link[sf:st_filter]{sf::st_filter()}}. It does the
 job of reprojecting the second object to the same CRS as the first,
 if that's needed.
 }

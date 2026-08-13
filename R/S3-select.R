@@ -1,5 +1,3 @@
-#' @importFrom dplyr select_vars
-#'
 select_SpatialData <- function (.data, ...) {
   selected <- dplyr::select(sf::st_as_sf(.data), ...)
   if (inherits(.data, "Spatial")) {

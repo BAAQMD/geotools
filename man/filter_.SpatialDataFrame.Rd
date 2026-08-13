@@ -4,14 +4,12 @@
 \alias{filter_.SpatialDataFrame}
 \title{Filter (subset) a Spatial*DataFrame object}
 \usage{
-\method{filter_}{SpatialDataFrame}(.data, ..., .dots)
+filter_.SpatialDataFrame(.data, ..., .dots)
 }
 \arguments{
 \item{.data}{a \code{Spatial*DataFrame}}
 
 \item{...}{see \link{subset}}
-
-\item{.dots}{}
 }
 \value{
 a subset of the original \code{Spatial*DataFrame}

@@ -9,7 +9,6 @@
 #' @param ... passed to `sp::SpatialPointsDataFrame()`
 #' @param verbose display messages
 #'
-#' @importFrom dplyr select select_vars filter_at
 #' @importFrom sp SpatialPointsDataFrame
 #'
 #' @export

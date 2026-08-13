@@ -11,6 +11,6 @@ These objects are imported from other packages. Follow the links
 below to see their documentation.
 
 \describe{
-  \item{mapview}{\code{\link[mapview:mapView]{mapview}}}
+  \item{mapview}{\code{\link[mapview:mapview]{mapview()}}}
 }}
 

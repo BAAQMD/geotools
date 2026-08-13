@@ -1,7 +1,7 @@
 Package: geotools
 Type: Package
 Title: Manipulate and Filter Geospatial Data
-Version: 2024.02.26
+Version: 2026.08.12
 Author: David Holstius
 Maintainer: David Holstius <dholstius@baaqmd.gov>
 Description: Provides simplified, user-friendly ways to work with geodata.
@@ -68,6 +68,6 @@ ReverseDepends:
 Extends:
     sp,
     dplyr
-RoxygenNote: 7.3.3
 Roxygen: list(markdown = TRUE)
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.0
